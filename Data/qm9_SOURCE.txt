@@ -15,11 +15,3 @@ SMILES de-duplicated; random sample of 20000 with seed 0.
 Counts: records 133885, uncharacterized_dropped 3054, rdkit_failed 612, charged_dropped 139, duplicates_dropped 131, clean 129949, sampled 20000
 
 Output: qm9_subset_20k.csv, sha256 fb734353b28a557ebdcfe52efb1f0ec4a4fd2a1d792cbbe99a03e521d8faee29
-
---- qm9_isomers.csv ---
-Every clean QM9 molecule (same source, licence and filters as above, no sampling), for the assignment (the
-judge's test molecules and the DFT gaps): qm9_index, canonical SMILES without stereochemistry (of stereoisomers the lowest U0 is kept),
-molecular formula (RDKit), HOMO-LUMO gap and U0 (internal energy at
-0 K, B3LYP/6-31G(2df,p)), both converted from Hartree to eV (x 27.211386).
-Counts: records 133885, uncharacterized_dropped 3054, rdkit_failed 612, charged_dropped 139, duplicates_dropped 131, clean 129949, stereoisomers_merged 1, rows 129948
-Output: qm9_isomers.csv, sha256 e54a0b7b26230c218cf4c1321a1bc05a977a0588efa9f4e45ae7eff0ab5920e5
